@@ -1,4 +1,4 @@
-const mongoose = require ('mongoose');
+const mongoose = require('mongoose'); //import the mongooes package
 
 //schema
 const UserSchema = mongoose.Schema({
@@ -11,9 +11,8 @@ const UserSchema = mongoose.Schema({
         type: String,
         required: true,
     }
-
 });
 
 const Users = mongoose.model('user', UserSchema);
 
-module.exports = Users
+module.exports = Users;

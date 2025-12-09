@@ -1,6 +1,5 @@
-const mongoose = require ('mongoose');
+const mongoose = require('mongoose'); //import the mongooes package
 
-//schema
 const TodoSchema = mongoose.Schema({
     description: {
         required: true,
@@ -19,7 +18,6 @@ const TodoSchema = mongoose.Schema({
         ref: 'user',
         type: mongoose.Schema.Types.ObjectId,
     }
-
 });
 
 const Todo = mongoose.model('todo', TodoSchema);
